@@ -8,7 +8,10 @@
  */
 add_setup(async function () {
   await SpecialPowers.pushPrefEnv({
-    set: [["privacy.clearOnShutdown.cookies", true]],
+    set: [
+      ["privacy.clearOnShutdown.cookies", true],
+      ["privacy.sanitize.useOldClearHistoryDialog", false],
+    ],
   });
 });
 
