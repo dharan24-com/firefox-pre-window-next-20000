@@ -5,6 +5,10 @@
 with Files("**"):
     BUG_COMPONENT = ("Core", "Machine Learning: General")
 
+DIRS += [
+    "prompts",
+]
+
 MOZ_SRC_FILES += [
     "ChatUtils.mjs",
     "InsightsHistorySource.sys.mjs",
